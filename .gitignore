@@ -1,0 +1,21 @@
+# Компилированные файлы
+*.exe
+*.out
+*.obj
+*.o
+*.a
+*.lib
+*.dll
+
+# VS Code настройки проекта
+.vscode/
+
+# Файлы сборки и папки
+build/
+Debug/
+Release/
+*.log
+
+# Файлы системы
+.DS_Store
+Thumbs.db
